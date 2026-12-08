@@ -1,116 +1,151 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8" />
-        <title>Zaid Mouhamad - Developer</title>
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body>
-        
-        <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3" id="mainNav">
-            <div class="container px-4 px-lg-5">
-                <a class="navbar-brand" href="#home">Zaid Mouhamad</a>
-                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-                <div class="collapse navbar-collapse" id="navbarResponsive">
-                    <ul class="navbar-nav ms-auto my-2 my-lg-0">
-                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#project">Project</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-        <section class="page-section bg-primary" id="home">
-            <div class="container px-4 px-lg-5 h-100">
-                <div class="row gx-4 gx-lg-5 h-100 align-items-center justify-content-center text-center">
-                    <div class="col-lg-8 align-self-end">
-                        <h1 class="text-white font-weight-bold">Give your best to be succeed</h1>
-                        <hr class="divider" />
-                    </div>
-                    <div class="col-lg-8 align-self-baseline">
-                        <p class="text-white-75 mb-5">Hi, I'm Zaid, a junior developer based in Paris.</p>
-                        <a class="btn btn-primary btn-xl" href="#about">Find Out More</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-       
-        <section class="page-section bg-primary" id="about">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-lg-8 text-center">
-                        <p class="text-white-75 mb-4">Hi, I'm Zaid, a junior developer and I'm 20. Passionate about the world of computers and connected objects, 
-                            I am looking for a job to enrich my knowledge and skills.</p>
-                            <hr class="divider" />
-                        <p class="text-white-75 mb-4">Thanks to the many projects that I was able to carry out during my formation in IT DUT. I am able to ensure the development and 
-                            maintenance of applications. Also, I am able to meet the needs of users by proposing adequate solutions</p>
-                            <hr class="divider" />
-                        <p class="text-white-75 mb-4"> Want to know more about my skills and experiences</p>
-                        <a class="btn btn-light btn-xl" target="_blank" href="./assets/Mouhamad_Zaid_CV.pdf">Download the resume</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <div id="project">
-            <div class="container-fluid p-0">
-                <div class="row g-0">
-                    <div class="col-lg-4 col-sm-6">
-                        <a class="project-box" target="_blank" href="https://www.youtube.com/watch?v=_gwpUiXKjQQ" title="Automatic toilet">
-                            <img class="img-fluid" src="assets/img/automaticToilet.png" alt="..." />
-                            <div class="project-box-caption">
-                                <div class="project-name">Automatic toilet</div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-lg-4 col-sm-6">
-                        <a class="project-box" target="_blank" href="assets/GUESS_WHERE.zip" title="Guess Where">
-                            <img class="img-fluid" id="guessWhere"src="assets/img/guessWhere.png" alt="..." />
-                            <div class="project-box-caption">
-                                <div class="project-name">Guess Where</div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-lg-4 col-sm-6">
-                        <a class="project-box" target="_blank" href="https://mega.nz/file/Puw0CRIR#5qescYYkUTwpk8AoTLR55hhppXvA8akt5C1zT3Mnqbo" title="Enamis">
-                            <img class="img-fluid" src="assets/img/enamis.png" alt="..." />
-                            <div class="project-box-caption">
-                                <div class="project-name">Enamis</div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </div>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Portfolio de Zaid Mouhamad, développeur backend PHP et Symfony en Île-de-France. Projets, compétences et contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zaid Mouhamad — Développeur backend">
+  <meta property="og:description" content="Développeur backend PHP / Symfony. Découvrez mes projets et mon parcours.">
+  <title>Zaid Mouhamad — Développeur backend PHP / Symfony</title>
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#home" aria-label="Zaid Mouhamad, accueil"><span class="brand-mark">Z</span><span>zaid<span class="brand-dot">.</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#experience">Parcours</a>
+        <a class="nav-contact" href="#contact">Me contacter <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> Disponible pour de nouvelles opportunités · Île-de-France</p>
+        <h1>Je conçois des solutions<br><span class="gradient-text">backend fiables</span> et utiles.</h1>
+        <p class="hero-lead">Je suis <strong>Zaid Mouhamad</strong>, développeur backend spécialisé en PHP et Symfony. J'aime construire des applications structurées, concevoir des API et résoudre des problématiques techniques concrètes.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Découvrir mes projets <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="mailto:zaidmouhamad@gmail.com">Me contacter <span aria-hidden="true">↗</span></a>
         </div>
+        <div class="hero-meta"><span><span class="meta-icon">⌘</span> PHP · Symfony · API</span><span><span class="meta-icon">⌖</span> Île-de-France, France</span></div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Défiler vers la présentation"><span></span></a>
+    </section>
 
-        <section class="page-section bg-dark text-white">
-            <div class="container px-4 px-lg-5 text-center">
-                <h2 class="mb-4">Want to know more about my project go to my github page !</h2>
-                <a class="btn btn-light btn-xl" target="_blank" href="https://github.com/mhd-zaid">GitHub</a>
-            </div>
-        </section>
-        
-        <section class="page-section" id="contact">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-lg-8 col-xl-6 text-center">
-                        <h2 class="mt-0">Let's Get In Touch !</h2>
-                        <hr class="divider" />
-                        <h4>Email : zaidmouhamad@gmail.com</h4>
-                        <h4>LinkedIn : <a href="https://www.linkedin.com/in/zaid-mouhamad/" >https://www.linkedin.com/in/zaid-mouhamad/</a></h4>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <section class="section section-border" id="about">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">01 / À PROPOS</p>
+          <h2>Le backend au cœur<br>de l'expérience.</h2>
+        </div>
+        <div class="section-copy">
+          <p class="large-copy">Développeur diplômé d'un Mastère Ingénierie du Web à l'ESGI, je m'intéresse particulièrement à la conception et à l'évolution d'applications web.</p>
+          <p>Mon expérience en environnement professionnel m'a notamment amené à intervenir sur des projets de migration et de montée de version de sites web. J'accorde de l'importance à la lisibilité du code, à la fiabilité des applications et au travail en équipe.</p>
+          <p>Je souhaite aujourd'hui poursuivre mon parcours sur des missions backend où je peux contribuer au développement de fonctionnalités, à la conception d'API et à l'amélioration de l'existant.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/zaid-mouhamad/" target="_blank" rel="noreferrer">Mon profil LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
 
-        <footer class="bg-light py-5">
-            <div class="container px-4 px-lg-5"><div class="small text-center text-muted">Copyright &copy; 2021 - Zaid Mouhamad</div></div>
-        </footer>
+    <section class="section section-border" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 / COMPÉTENCES</p><h2>Mes outils de travail.</h2></div>
+          <p class="section-intro">Une base backend solide, complétée par des outils de conteneurisation, d'automatisation et de collaboration.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><h3>Backend</h3><div class="tags"><span>PHP</span><span>Symfony</span><span>Node.js</span><span>Go</span><span>API REST</span></div></article>
+          <article class="skill-card"><span class="skill-number">02</span><h3>Données</h3><div class="tags"><span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span></div></article>
+          <article class="skill-card"><span class="skill-number">03</span><h3>DevOps & outils</h3><div class="tags"><span>Docker</span><span>Git</span><span>GitLab CI/CD</span><span>Linux</span><span>Bash</span><span>Ansible</span><span>Terraform</span><span>Kubernetes · bases</span></div></article>
+        </div>
+        <p class="small-note">Les technologies présentées reflètent mes expériences professionnelles et projets de formation, avec des niveaux de pratique variables.</p>
+      </div>
+    </section>
 
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
-        <script src="js/scripts.js"></script>
-    </body>
+    <section class="section section-border" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / PROJETS</p><h2>Du concret, du code.</h2></div>
+          <p class="section-intro">Une sélection de projets réalisés principalement dans le cadre de mon Mastère à l'ESGI. Les dépôts permettent de découvrir le code et les choix techniques.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured">
+            <div class="project-top"><span class="project-index">01 — PROJET SÉLECTIONNÉ</span><span class="project-arrow">↗</span></div>
+            <h3>Instant Studio</h3>
+            <p>Projet web construit autour de Symfony et d'une architecture orientée API, avec une chaîne de développement conteneurisée.</p>
+            <div class="tags"><span>Symfony</span><span>API Platform</span><span>Docker</span><span>JWT</span><span>CI/CD</span></div>
+            <a class="project-link" href="https://github.com/mhd-zaid/Instant-Studio" target="_blank" rel="noreferrer">Explorer le dépôt <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">02</span><span class="project-arrow">↗</span></div>
+            <h3>Presta-Auto</h3>
+            <p>Application développée avec PHP et Symfony, utilisant Doctrine et intégrant un parcours de paiement.</p>
+            <div class="tags"><span>PHP</span><span>Symfony</span><span>Doctrine</span><span>Stripe</span><span>Docker</span></div>
+            <a class="project-link" href="https://github.com/mhd-zaid/Presta-Auto" target="_blank" rel="noreferrer">Explorer le dépôt <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">03</span><span class="project-arrow">↗</span></div>
+            <h3>SneakPeak</h3>
+            <p>Projet backend JavaScript avec gestion des données et intégration de services de paiement.</p>
+            <div class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>PostgreSQL</span><span>Stripe</span></div>
+            <a class="project-link" href="https://github.com/mhd-zaid/SneakPeak" target="_blank" rel="noreferrer">Explorer le dépôt <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">04</span><span class="project-arrow">↗</span></div>
+            <h3>Edumeet</h3>
+            <p>Projet backend développé en Go, avec authentification, cache et supervision.</p>
+            <div class="tags"><span>Go</span><span>Fiber</span><span>Redis</span><span>JWT</span><span>Prometheus</span></div>
+            <a class="project-link" href="https://github.com/mhd-zaid/Edumeet" target="_blank" rel="noreferrer">Explorer le dépôt <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">05</span><span class="project-arrow">↗</span></div>
+            <h3>CarbonOffice</h3>
+            <p>Application basée sur Symfony et EasyAdmin, avec une base de données PostgreSQL.</p>
+            <div class="tags"><span>Symfony</span><span>EasyAdmin</span><span>PostgreSQL</span><span>Docker</span></div>
+            <a class="project-link" href="https://github.com/mhd-zaid/CarbonOffice" target="_blank" rel="noreferrer">Explorer le dépôt <span>↗</span></a>
+          </article>
+        </div>
+        <p class="small-note">Ces projets sont des réalisations académiques en équipe. Les dépôts présentent le travail collectif ; les contributions individuelles sont à distinguer au cas par cas.</p>
+        <a class="text-link github-link" href="https://github.com/mhd-zaid" target="_blank" rel="noreferrer">Voir tous mes dépôts GitHub <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section section-border" id="experience">
+      <div class="container two-column">
+        <div><p class="eyebrow">04 / PARCOURS</p><h2>Formation & expérience.</h2></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-date">2025 — 2026</span><div><h3>Ingénieur étude et développement</h3><p class="timeline-place">SYMOLIA · ESN</p><p>Intervention sur des projets de migration et de montée de version de sites web vers une nouvelle infrastructure.</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">2025</span><div><h3>Mastère Ingénierie du Web</h3><p class="timeline-place">ESGI</p><p>Formation supérieure en développement web et ingénierie logicielle, avec réalisation de projets en équipe.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">05 / CONTACT</p>
+        <h2>Un projet ou une opportunité ?<br><span class="gradient-text">Parlons-en.</span></h2>
+        <p>Je suis ouvert aux opportunités backend en Île-de-France et aux échanges autour de projets web.</p>
+        <a class="button button-primary" href="mailto:zaidmouhamad@gmail.com">zaidmouhamad@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="social-links"><a href="https://www.linkedin.com/in/zaid-mouhamad/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/mhd-zaid" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.malt.fr/profile/zaidmouhamad" target="_blank" rel="noreferrer">Malt ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">Z</span><span>zaid<span class="brand-dot">.</span></span></a><p>Conçu et développé par Zaid Mouhamad · <span id="year">2026</span></p><a href="#home">Retour en haut ↑</a></div></footer>
+  <script src="js/scripts.js"></script>
+</body>
 </html>
