@@ -9,7 +9,7 @@
   <meta property="og:title" content="Zaid Mouhamad — Développeur backend">
   <meta property="og:description" content="Développeur backend PHP / Symfony. Découvrez mes projets et mon parcours.">
   <title>Zaid Mouhamad — Développeur backend PHP / Symfony</title>
-  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -39,7 +39,8 @@
         <p class="hero-lead">Je suis <strong>Zaid Mouhamad</strong>, développeur backend spécialisé en PHP et Symfony. J'aime construire des applications structurées, concevoir des API et résoudre des problématiques techniques concrètes.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Découvrir mes projets <span aria-hidden="true">↓</span></a>
-          <a class="button button-secondary" href="mailto:zaidmouhamad@gmail.com">Me contacter <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="mailto:contact@zaidmouhamad.fr">Me contacter <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="assets/zaid-mouhamad-cv.pdf" download="Zaid-Mouhamad-CV.pdf">Télécharger mon CV <span aria-hidden="true">↓</span></a>
         </div>
         <div class="hero-meta"><span><span class="meta-icon">⌘</span> PHP · Symfony · API</span><span><span class="meta-icon">⌖</span> Île-de-France, France</span></div>
       </div>
@@ -126,10 +127,51 @@
 
     <section class="section section-border" id="experience">
       <div class="container two-column">
-        <div><p class="eyebrow">04 / PARCOURS</p><h2>Formation & expérience.</h2></div>
-        <div class="timeline">
-          <article class="timeline-item"><span class="timeline-date">2025 — 2026</span><div><h3>Ingénieur étude et développement</h3><p class="timeline-place">SYMOLIA · ESN</p><p>Intervention sur des projets de migration et de montée de version de sites web vers une nouvelle infrastructure.</p></div></article>
-          <article class="timeline-item"><span class="timeline-date">2025</span><div><h3>Mastère Ingénierie du Web</h3><p class="timeline-place">ESGI</p><p>Formation supérieure en développement web et ingénierie logicielle, avec réalisation de projets en équipe.</p></div></article>
+        <div>
+          <p class="eyebrow">04 / PARCOURS</p>
+          <h2>Des expériences concrètes, du legacy au backend moderne.</h2>
+          <p class="section-intro experience-intro">Développement backend, modernisation d'applications et automatisation des déploiements.</p>
+        </div>
+        <div>
+          <div class="timeline">
+            <article class="timeline-item timeline-item-featured">
+              <span class="timeline-date">SEPT. 2025 — DÉC. 2026</span>
+              <div>
+                <h3>Ingénieur d’études et développement</h3>
+                <p class="timeline-place">SYMOLIA GROUPE · Mission chez CRÉDIT AGRICOLE</p>
+                <p class="timeline-summary">Participation au portage d’environ <strong>280 applications PHP 5 / Zend vers PHP 8</strong>, dans un environnement Linux, Docker et Kubernetes.</p>
+                <ul class="timeline-details">
+                  <li>Migration du code legacy, adaptation des dépendances et correction des incompatibilités PHP 8.</li>
+                  <li>Patch, adaptation ou remplacement de bibliothèques obsolètes, dont certaines bibliothèques internes.</li>
+                  <li>Requêtes SQL et procédures stockées sur SQL Server ; tests manuels de non-régression et comparaison des comportements avant/après migration.</li>
+                  <li>Adaptation des Dockerfiles, pipelines GitLab CI/CD et manifests Kubernetes pour la livraison des applications.</li>
+                  <li>Contribution en Bash à l’évolution d’un script automatisant une partie du portage Zend ; suivi des incidents de production et coordination avec les équipes Data, client et métier.</li>
+                </ul>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">2022 — 2025</span>
+              <div>
+                <h3>Développeur web</h3>
+                <p class="timeline-place">EUROPEA SERVICES · ÉQUIPE DÉVELOPPEMENT APPLICATIF</p>
+                <p class="timeline-summary">Développement backend PHP / Symfony et participation à l’évolution et à la sécurisation d’applications web.</p>
+                <ul class="timeline-details">
+                  <li>Développement de code documenté et testé : tests unitaires, tests end-to-end et bases de données dédiées aux tests.</li>
+                  <li>Migration d’applications PHP et de bases de données, maintenance des tâches planifiées (CRON) et audits de sécurité applicative.</li>
+                  <li>Participation à la coordination du pôle backend, aux revues de code et à la structuration des processus.</li>
+                  <li>Automatisation des déploiements avec Terraform, Ansible et GitLab CI/CD.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+          <div class="education-block">
+            <p class="eyebrow">FORMATION</p>
+            <div class="education-list">
+              <article class="education-item"><span>2023 — 2025</span><div><h3>Master Ingénierie du Web</h3><p>ESGI · Paris · Diplôme obtenu en 2025</p></div></article>
+              <article class="education-item"><span>2022 — 2023</span><div><h3>Bachelor Ingénierie du Web</h3><p>ESGI · Paris</p></div></article>
+              <article class="education-item"><span>2019 — 2021</span><div><h3>DUT Informatique</h3><p>IUT de Paris · Paris 16e</p></div></article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -139,7 +181,7 @@
         <p class="eyebrow">05 / CONTACT</p>
         <h2>Un projet ou une opportunité ?<br><span class="gradient-text">Parlons-en.</span></h2>
         <p>Je suis ouvert aux opportunités backend en Île-de-France et aux échanges autour de projets web.</p>
-        <a class="button button-primary" href="mailto:zaidmouhamad@gmail.com">zaidmouhamad@gmail.com <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary" href="mailto:contact@zaidmouhamad.fr">contact@zaidmouhamad.fr <span aria-hidden="true">↗</span></a>
         <div class="social-links"><a href="https://www.linkedin.com/in/zaid-mouhamad/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/mhd-zaid" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.malt.fr/profile/zaidmouhamad" target="_blank" rel="noreferrer">Malt ↗</a></div>
       </div>
     </section>
